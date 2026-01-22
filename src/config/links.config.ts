@@ -10,6 +10,8 @@ export const Links = {
     dashboard: "/dashboard",
     metrics: "/metrics",
     goals: "/goals",
+    tips: "/tips",
+    history: "/history",
     profile: "/profile",
     settings: "/settings",
 

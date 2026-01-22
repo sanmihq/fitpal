@@ -1,15 +1,25 @@
 "use client";
 
-import { useUserData } from "@/hooks/useUserData";
+import { useAppUser } from "@/hooks/useAppUser";
 
 export default function OnboardingPage() {
-  const user = useUserData();
-  const username = user.userData?.firstName || "User";
+  const { user, loading } = useAppUser();
+
+  if (loading) {
+    return (
+      <main className="flex h-screen items-center justify-center">
+        <p>Loading...</p>
+      </main>
+    );
+  }
+
+  const name = user?.firstName ?? "User";
+
   return (
     <main className="flex h-screen flex-col items-center justify-center">
       <h1>Onboarding Page</h1>
       <p>
-        Welcome {username} to the onboarding process! Follow the steps to get
+        Welcome {name} to the onboarding process! Follow the steps to get
         started.
       </p>
     </main>

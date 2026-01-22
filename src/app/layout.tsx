@@ -14,7 +14,7 @@ export default function RootLayout({
   return (
     <ClerkProvider>
       <html lang="en">
-        <body className={`${fonts.bricolage.className} antialiased`}>
+        <body className={`${fonts.familjen.className} antialiased`}>
           {children}
         </body>
       </html>

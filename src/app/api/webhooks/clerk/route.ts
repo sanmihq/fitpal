@@ -65,7 +65,7 @@ export async function POST(req: NextRequest) {
             profilePicture: image_url ?? null,
             createdAt: admin.firestore.FieldValue.serverTimestamp(),
           });
-        console.log(`User created: ${id}`);
+        // console.log(`User created: ${id}`);
       } catch (error) {
         console.error("Failed to create user in Firestore:", error);
         return NextResponse.json(
